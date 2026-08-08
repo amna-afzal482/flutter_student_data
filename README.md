@@ -24,7 +24,6 @@ The app allows students to manage their profile, notes, favourite subjects, app 
 
 - **Flutter**
 - **Dart**
-- **Provider**
 - **Hive**
 - **SharedPreferences**
 - **Material UI**
@@ -75,9 +74,11 @@ lib/
 ├── favourite_widgets/
 ├── language_widgets/
 ├── models/
-├── provider/
 ├── screens/
 ├── services/
 ├── setting_widgets/
 ├── theme_widgets/
 └── validations/
+## 🎥 App Demo
+
+[![Flutter Student Data App Demo](assets/app_preview.png)](YOUR_VIDEO_LINK)
