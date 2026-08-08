@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_student_data/screens/login_screen.dart';
 import 'package:flutter_student_data/screens/splash_screen.dart';
 import 'package:flutter_student_data/services/shared_pref_services.dart';
 
@@ -83,7 +84,7 @@ class LogoutDialog {
                         Navigator.pushAndRemoveUntil(
                           context,
                           MaterialPageRoute(
-                            builder: (_) => const SplashScreen(),
+                            builder: (_) => const LoginScreen(),
                           ),
                           (route) => false,
                         );
