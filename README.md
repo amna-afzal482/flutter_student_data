@@ -1,16 +1,83 @@
-# flutter_student_data
+# 📚 Flutter Student Data App
 
-A new Flutter project.
+A simple and modern **Student Data Management App** built with Flutter.
 
-## Getting Started
+The app allows students to manage their profile, notes, favourite subjects, app theme, and other personal settings with local data storage.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🔐 Login & Signup
+- 👤 Student Profile
+- ✏️ Edit & Update Profile
+- 📝 Notes Management
+- ⭐ Favourite Subjects
+- 🔍 Search Subjects
+- 🌙 Light & Dark Theme
+- 🌐 Language Selection
+- 🚪 Logout
+- 💾 Local Data Storage
+- 📱 Clean & Responsive UI
+- 🧭 Bottom Navigation
+- 🏠 Student Dashboard
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter**
+- **Dart**
+- **Provider**
+- **Hive**
+- **SharedPreferences**
+- **Material UI**
+
+## 💾 Local Storage
+
+The app uses different local storage solutions depending on the type of data:
+
+### SharedPreferences
+
+Used for small data such as:
+
+- User information
+- Login status
+- Remember Me
+- Theme settings
+- Language settings
+
+### Hive
+
+Used for larger structured data such as:
+
+- Student Notes
+- Note objects
+- Offline note storage
+
+## 📱 Main Screens
+
+- Splash Screen
+- Login Screen
+- Signup Screen
+- Home Dashboard
+- Notes Screen
+- Favourite Subjects
+- Settings Screen
+- Profile Screen
+- Theme Screen
+- Language Screen
+
+## 🏗️ Architecture
+
+The project is organized into separate folders for better maintainability:
+
+```text
+lib/
+├── custom_widgets/
+├── data/
+├── favourite_widgets/
+├── language_widgets/
+├── models/
+├── provider/
+├── screens/
+├── services/
+├── setting_widgets/
+├── theme_widgets/
+└── validations/
