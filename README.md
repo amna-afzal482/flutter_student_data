@@ -79,6 +79,4 @@ lib/
 ├── setting_widgets/
 ├── theme_widgets/
 └── validations/
-## 🎥 App Demo
 
-[![Flutter Student Data App Demo](assets/app_preview.png)](YOUR_VIDEO_LINK)
