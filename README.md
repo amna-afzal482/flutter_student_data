@@ -4,6 +4,12 @@ A simple and modern **Student Data Management App** built with Flutter.
 
 The app allows students to manage their profile, notes, favourite subjects, app theme, and other personal settings with local data storage.
 
+## 🎥 App Demo
+
+[![Watch App Demo](https://github.com/user-attachments/assets/bd6e68d1-83d3-4c6b-b5b3-cbcbaec6ffe3)](https://github.com/user-attachments/assets/bd6e68d1-83d3-4c6b-b5b3-cbcbaec6ffe3)
+
+> ▶️ Click the preview above to watch the app demonstration.
+
 ## ✨ Features
 
 - 🔐 Login & Signup
@@ -79,4 +85,3 @@ lib/
 ├── setting_widgets/
 ├── theme_widgets/
 └── validations/
-
